@@ -1,7 +1,7 @@
 import sys
 import cv2
 import time
-from src.args import get_args
+from args import get_args
 
 def frame_to_ascii(frame, width, height, charset=None, is_console=True) -> str:
     if charset == None:
